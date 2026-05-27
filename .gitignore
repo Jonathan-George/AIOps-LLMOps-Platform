@@ -1,0 +1,27 @@
+# Secrets & env files
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Data (important for your stack)
+data/
+workflows/
+monitoring/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Container volumes (optional safety)
+*.tar
+*.tar.gz
